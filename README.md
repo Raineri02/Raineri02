@@ -1,8 +1,8 @@
-# 👩🏻‍💻 Gustavo Raineri
+# 👨🏽‍💻 Gustavo Raineri
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Gustavo Raineri, tenho 23 anos e sou de São Paulo . Estou cursando Análise e Desenvolvimento de Sistemas na Faculdade Anhembi Morumbi. Ao longo da minha jornada, concluí cursos relevantes na área de tecnologia, entre eles:
+Me chamo Gustavo Raineri, tenho 23 anos e sou natural de São Paulo . Estou cursando Análise e Desenvolvimento de Sistemas na Faculdade Anhembi Morumbi. Ao longo da minha jornada, concluí cursos relevantes na área de tecnologia, entre eles:
 Bootcamp XP Educação – Full Stack
 Bootcamp Heinick – SGBD e Banco de Dados com IA
 
@@ -158,6 +158,10 @@ Bootcamp Heinick – SGBD e Banco de Dados com IA
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raineri02&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
   />
 
+
+           
+            
+</p>
 
            
             <
