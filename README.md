@@ -1,74 +1,33 @@
-👨🏽‍💻 Gustavo Raineri
+# Olá, eu sou Gustavo Raineri 👋
 
-🚀 Desenvolvedor FullStack em formação
-📍 São Paulo, Brasil
+Estudante de **Análise e Desenvolvimento de Sistemas** em São Paulo, com foco em desenvolvimento de software, automações e banco de dados.
 
----
+## Sobre mim
 
-💡 Sobre mim
+Desenvolvo projetos práticos para transformar estudos em experiência real. Atualmente trabalho principalmente com Python, JavaScript, TypeScript, React, React Native e SQL, enquanto continuo evoluindo em Flutter e arquitetura de software.
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na Anhembi Morumbi, apaixonado por tecnologia e focado em construir soluções reais.
-
-Atualmente estou evoluindo minhas habilidades em desenvolvimento full stack, banco de dados e automações, com foco em projetos práticos e escaláveis.
-
-🎯 Objetivo: me tornar um desenvolvedor completo e atuar com projetos que gerem impacto real.
-
----
-
-🧠 Tecnologias e Ferramentas
+## Tecnologias
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="35px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="35px"/>
-</p>---
-
-
-📊 Estatísticas do GitHub
-<p align="left">
-  <img 
-    height="180em" 
-    src="https://github-stats-extended.vercel.app/api?username=Raineri02&show_icons=true&theme=tokyonight&include_all_commits=true"
-  /><img 
-height="180em" 
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raineri02&layout=compact&theme=tokyonight"
-/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" width="38" height="38" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="38" height="38" />
 </p>
 
+## Projetos em destaque
 
-📚 Atualmente estudando
+- [Ideaverse](https://github.com/Raineri02/ideaverse) — aplicativo mobile para organizar ideias e projetos, desenvolvido com React Native, Expo, TypeScript e Supabase.
+- [Monitor de perfis do Telegram](https://github.com/Raineri02/bottelegram) — automação em Python com Telethon, filtros configuráveis e controle de usuários processados.
+- [Sistema de oficina mecânica](https://github.com/Raineri02/Desafio-banco-de-dados-2) — modelagem relacional, dados de teste e consultas em MySQL.
 
-- Arquitetura de software
-- APIs e automações
-- Inteligência Artificial aplicada
-- Banco de dados avançado
+## Contato
 
----
-
-📬 Contato
-
-<p align="left">
-  <a href="https://github.com/Raineri02">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>---
-
-⚡ Diferencial
-
-✔ Foco em projetos práticos
-✔ Aprendizado contínuo
-✔ Interesse em inovação e tecnologia
-
----
-
-⭐ Se curtir meus projetos, não esqueça de deixar uma estrela!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-raineri-88486a331/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raineri02)
