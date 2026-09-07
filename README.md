@@ -33,19 +33,17 @@ Atualmente estou evoluindo minhas habilidades em desenvolvimento full stack, ban
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="35px"/>
 </p>---
 
-📊 Estatísticas do GitHub
 
+📊 Estatísticas do GitHub
 <p align="left">
   <img 
     height="180em" 
-    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Raineri02&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"
+    src="https://github-stats-extended.vercel.app/api?username=Raineri02&show_icons=true&theme=tokyonight&include_all_commits=true"
   /><img 
 height="180em" 
-src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Raineri02&layout=compact&theme=tokyonight"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raineri02&layout=compact&theme=tokyonight"
 />
-
-</p>---
-
+</p>
 
 
 📚 Atualmente estudando
